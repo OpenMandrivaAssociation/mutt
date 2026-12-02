@@ -10,10 +10,10 @@
 Summary:	Text mode mail user agent
 Name:		mutt
 Version:	2.4.3
-Release:	1
+Release:	2
 License:	GPLv2
 Group:		Networking/Mail
-Url:		https://www.mutt.org/
+Url:		http://www.mutt.org/
 Source0:	http://ftp.mutt.org/pub/mutt/%{name}-%{version}.tar.gz
 Source1:	http://ftp.mutt.org/pub/mutt/%{name}-%{version}.tar.gz.asc
 # To make use of bzip2/gzip files
